@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "Attorney at Law",
+    "authority": "State Bar of California",
+    "licenseNumber": "CA-800123",
+    "issueDate": "2021-03-12",
+    "expirationDate": null,
+    "status": "verified",
+    "createdAt": "2026-12-01T11:36:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Professional Engineer (Civil)",
+    "authority": "Texas Board of Professional Engineers",
+    "licenseNumber": "TX-866204",
+    "issueDate": "2019-07-01",
+    "expirationDate": "2027-06-30",
+    "status": "verified",
+    "createdAt": "2026-11-28T09:15:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Registered Nurse",
+    "authority": "New York State Board of Nursing",
+    "licenseNumber": "NY-162907",
+    "issueDate": "2020-01-20",
+    "expirationDate": "2026-01-19",
+    "status": "draft",
+    "createdAt": "2026-11-27T14:02:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Certified Public Accountant",
+    "authority": "Florida Board of Accountancy",
+    "licenseNumber": "FL-812445",
+    "issueDate": "2018-09-05",
+    "expirationDate": "2028-09-04",
+    "status": "in_review",
+    "createdAt": "2026-11-26T16:40:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Architect",
+    "authority": "Illinois Department of Professional Regulation",
+    "licenseNumber": "IL-443718",
+    "issueDate": "2022-04-18",
+    "expirationDate": "2026-04-17",
+    "status": "draft",
+    "createdAt": "2026-11-25T10:38:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Real Estate Broker",
+    "authority": "Washington Department of Licensing",
+    "licenseNumber": "WA-557120",
+    "issueDate": "2020-11-02",
+    "expirationDate": "2026-11-01",
+    "status": "in_review",
+    "createdAt": "2026-11-24T08:21:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Licensed Clinical Social Worker",
+    "authority": "Massachusetts Board of Registration",
+    "licenseNumber": "MA-304981",
+    "issueDate": "2017-05-14",
+    "expirationDate": null,
+    "status": "verified",
+    "createdAt": "2026-11-23T13:55:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Electrical Contractor",
+    "authority": "Ohio Construction Industry Board",
+    "licenseNumber": "OH-219640",
+    "issueDate": "2021-08-30",
+    "expirationDate": "2027-08-29",
+    "status": "draft",
+    "createdAt": "2026-11-22T15:10:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Pharmacist",
+    "authority": "Pennsylvania State Board of Pharmacy",
+    "licenseNumber": "PA-670355",
+    "issueDate": "2019-02-11",
+    "expirationDate": "2027-02-10",
+    "status": "verified",
+    "createdAt": "2026-11-21T11:05:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Insurance Producer",
+    "authority": "Georgia Department of Insurance",
+    "licenseNumber": "GA-948812",
+    "issueDate": "2023-06-06",
+    "expirationDate": "2026-06-05",
+    "status": "in_review",
+    "createdAt": "2026-11-20T09:48:00Z"
+  },
+  {
+    "id": 11,
+    "title": "Physician and Surgeon",
+    "authority": "Medical Board of California",
+    "licenseNumber": "CA-A128843",
+    "issueDate": "2016-10-09",
+    "expirationDate": "2026-10-08",
+    "status": "verified",
+    "createdAt": "2026-11-19T17:30:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Land Surveyor",
+    "authority": "Colorado State Board of Licensure",
+    "licenseNumber": "CO-731526",
+    "issueDate": "2022-12-12",
+    "expirationDate": null,
+    "status": "draft",
+    "createdAt": "2026-11-18T12:12:00Z"
+  },
+  {
+    "id": 13,
+    "title": "Dental Hygienist",
+    "authority": "Oregon Board of Dentistry",
+    "licenseNumber": "OR-585097",
+    "issueDate": "2020-03-23",
+    "expirationDate": "2028-03-22",
+    "status": "in_review",
+    "createdAt": "2026-11-17T10:01:00Z"
+  },
+  {
+    "id": 14,
+    "title": "Private Investigator",
+    "authority": "Arizona Department of Public Safety",
+    "licenseNumber": "AZ-402276",
+    "issueDate": "2021-01-15",
+    "expirationDate": "2025-01-14",
+    "status": "draft",
+    "createdAt": "2026-11-16T14:44:00Z"
+  },
+  {
+    "id": 15,
+    "title": "Mortgage Loan Originator",
+    "authority": "Nationwide Multistate Licensing System",
+    "licenseNumber": "NMLS-1183059",
+    "issueDate": "2024-05-27",
+    "expirationDate": "2026-12-31",
+    "status": "verified",
+    "createdAt": "2026-11-15T09:09:00Z"
+  }
+]
